@@ -1,0 +1,20 @@
+# TIL
+
+Today I Learned. 그날 배운 것을 짧게 남기는 저장소입니다.
+정리된 글은 블로그 [itlab0816.github.io](https://itlab0816.github.io)에 씁니다.
+
+## 규칙
+
+- 분야별 폴더에 마크다운 파일 하나로 남깁니다. 예: `mysql/gap-lock.md`
+- 파일 첫 줄 `# 제목`이 아래 목차에 쓰입니다.
+- 목차는 push하면 GitHub Actions가 자동으로 갱신합니다. 직접 고치지 않습니다.
+
+## 목차
+
+<!-- TOC:START -->
+총 1개
+
+### analytics (1)
+
+- [GA4에 새 서비스 계정 권한을 줄 때 "Google 계정과 일치하지 않습니다"가 뜨는 경우](analytics/ga4-service-account-access.md)
+<!-- TOC:END -->
