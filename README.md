@@ -12,9 +12,17 @@ Today I Learned. 그날 배운 것을 짧게 남기는 저장소입니다.
 ## 목차
 
 <!-- TOC:START -->
-총 1개
+총 3개
 
 ### analytics (1)
 
 - [GA4에 새 서비스 계정 권한을 줄 때 "Google 계정과 일치하지 않습니다"가 뜨는 경우](analytics/ga4-service-account-access.md)
+
+### design-pattern (1)
+
+- [공통화할 때 전략 패턴과 템플릿 메서드 고르기](design-pattern/strategy-vs-template-method.md)
+
+### spring (1)
+
+- [인터셉터 권한 체크는 requestURI 말고 lookupPath 로](spring/interceptor-auth-path-check.md)
 <!-- TOC:END -->
