@@ -24,7 +24,7 @@ Today I Learned. 그날 배운 것을 짧게 남기는 저장소입니다.
 
 ### process (1)
 
-- [스프린트 없이 데일리 스크럼만 할 때 빠지는 것](process/daily-scrum-without-sprint.md)
+- [스프린트 없이 데일리 스크럼만 하는 팀에서 보고 배운 것](process/daily-scrum-without-sprint.md)
 
 ### spring (1)
 
