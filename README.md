@@ -12,7 +12,7 @@ Today I Learned. 그날 배운 것을 짧게 남기는 저장소입니다.
 ## 목차
 
 <!-- TOC:START -->
-총 3개
+총 4개
 
 ### analytics (1)
 
@@ -21,6 +21,10 @@ Today I Learned. 그날 배운 것을 짧게 남기는 저장소입니다.
 ### design-pattern (1)
 
 - [공통화할 때 전략 패턴과 템플릿 메서드 고르기](design-pattern/strategy-vs-template-method.md)
+
+### process (1)
+
+- [스프린트 없이 데일리 스크럼만 할 때 빠지는 것](process/daily-scrum-without-sprint.md)
 
 ### spring (1)
 
