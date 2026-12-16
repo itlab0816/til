@@ -69,4 +69,4 @@ public class Sender {
 
 ## 실제 사례
 
-업체별로 복제된 배치에 적용해 보고 보류한 과정: [블로그 글](https://itlab0816.github.io/posts/coupon-status-batch-strategy-pattern/)
+업체별로 복제된 배치에 적용해 보고 보류한 과정: [블로그 글](https://dev.dduming.com/posts/coupon-status-batch-strategy-pattern/)

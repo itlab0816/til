@@ -1,7 +1,7 @@
 # TIL
 
 Today I Learned. 그날 배운 것을 짧게 남기는 저장소입니다.
-정리된 글은 블로그 [itlab0816.github.io](https://itlab0816.github.io)에 씁니다.
+정리된 글은 블로그 [itlab0816.github.io](https://dev.dduming.com)에 씁니다.
 
 ## 규칙
 
