@@ -12,11 +12,15 @@ Today I Learned. 그날 배운 것을 짧게 남기는 저장소입니다.
 ## 목차
 
 <!-- TOC:START -->
-총 4개
+총 5개
 
 ### analytics (1)
 
 - [GA4에 새 서비스 계정 권한을 줄 때 "Google 계정과 일치하지 않습니다"가 뜨는 경우](analytics/ga4-service-account-access.md)
+
+### database (1)
+
+- [입력 항목이 자주 바뀌면 컬럼 대신 EAV, 정의에는 버전](database/eav-definition-version.md)
 
 ### design-pattern (1)
 
