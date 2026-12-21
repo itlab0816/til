@@ -12,11 +12,16 @@ Today I Learned. 그날 배운 것을 짧게 남기는 저장소입니다.
 ## 목차
 
 <!-- TOC:START -->
-총 6개
+총 10개
 
 ### analytics (1)
 
 - [GA4에 새 서비스 계정 권한을 줄 때 "Google 계정과 일치하지 않습니다"가 뜨는 경우](analytics/ga4-service-account-access.md)
+
+### architecture (2)
+
+- [MSA(마이크로서비스 아키텍처) 정리](architecture/what-is-msa.md)
+- [이벤트 기반 아키텍처(EDA) 정리](architecture/event-driven-architecture.md)
 
 ### database (2)
 
@@ -27,11 +32,16 @@ Today I Learned. 그날 배운 것을 짧게 남기는 저장소입니다.
 
 - [공통화할 때 전략 패턴과 템플릿 메서드 고르기](design-pattern/strategy-vs-template-method.md)
 
+### jpa (1)
+
+- [JPA 조회 성능 정리](jpa/query-performance.md)
+
 ### process (1)
 
 - [스프린트 없이 데일리 스크럼만 하는 팀에서 보고 배운 것](process/daily-scrum-without-sprint.md)
 
-### spring (1)
+### spring (2)
 
+- [Spring Security 기본 구조 정리](spring/spring-security-basics.md)
 - [인터셉터 권한 체크는 requestURI 말고 lookupPath 로](spring/interceptor-auth-path-check.md)
 <!-- TOC:END -->
