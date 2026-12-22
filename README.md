@@ -12,7 +12,11 @@ Today I Learned. 그날 배운 것을 짧게 남기는 저장소입니다.
 ## 목차
 
 <!-- TOC:START -->
-총 10개
+총 13개
+
+### ai (1)
+
+- [LLM(대규모 언어 모델) 정리](ai/what-is-llm.md)
 
 ### analytics (1)
 
@@ -32,12 +36,14 @@ Today I Learned. 그날 배운 것을 짧게 남기는 저장소입니다.
 
 - [공통화할 때 전략 패턴과 템플릿 메서드 고르기](design-pattern/strategy-vs-template-method.md)
 
-### jpa (1)
+### jpa (2)
 
 - [JPA 조회 성능 정리](jpa/query-performance.md)
+- [스프링 트랜잭션과 영속성 컨텍스트 정리](jpa/transaction-persistence-context.md)
 
-### process (1)
+### process (2)
 
+- [TIL(Today I Learned) 정리](process/what-is-til.md)
 - [스프린트 없이 데일리 스크럼만 하는 팀에서 보고 배운 것](process/daily-scrum-without-sprint.md)
 
 ### spring (2)
