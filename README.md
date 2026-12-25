@@ -12,7 +12,7 @@ Today I Learned. 그날 배운 것을 짧게 남기는 저장소입니다.
 ## 목차
 
 <!-- TOC:START -->
-총 15개
+총 16개
 
 ### ai (1)
 
@@ -36,8 +36,9 @@ Today I Learned. 그날 배운 것을 짧게 남기는 저장소입니다.
 
 - [공통화할 때 전략 패턴과 템플릿 메서드 고르기](design-pattern/strategy-vs-template-method.md)
 
-### jpa (4)
+### jpa (5)
 
+- [JPA 대량 처리 정리](jpa/bulk-processing.md)
 - [JPA 락과 동시성 정리](jpa/locking-concurrency.md)
 - [JPA 연관관계 매핑 정리](jpa/association-mapping.md)
 - [JPA 조회 성능 정리](jpa/query-performance.md)
