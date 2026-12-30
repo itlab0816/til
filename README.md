@@ -12,13 +12,14 @@ Today I Learned. 그날 배운 것을 짧게 남기는 저장소입니다.
 ## 목차
 
 <!-- TOC:START -->
-총 19개
+총 20개
 
-### ai (4)
+### ai (5)
 
 - [LLM(대규모 언어 모델) 정리](ai/what-is-llm.md)
 - [RAG(검색 증강 생성) 정리](ai/rag.md)
 - [도구 사용과 에이전트 정리](ai/tool-use-agents.md)
+- [백엔드에 LLM API 붙일 때 정리](ai/llm-api-backend.md)
 - [임베딩과 벡터 검색 정리](ai/embeddings-vector-search.md)
 
 ### analytics (1)
